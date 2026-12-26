@@ -1,0 +1,21 @@
+Lean 4.32.1 / mathlib v4.32.1
+Verify.ps1 with kernel replay and a local mathlib cache.
+All Git revisions for the cached dependencies match lake-manifest.json.
+
+Build completed successfully (8704 jobs).
+'Sine.Noise.fidelity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sine.Noise.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sine.ordered_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sine.ordered_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sine.theorem_I_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sine.theorem_I_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sine.epsilon_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sine.minimax_sharp_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sine.tradeoff_sharp_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sine.exists_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 49 modules and 560 declarations, including 428 theorem declarations (generated declarations included).
+All axiom dependencies belong to [propext, Classical.choice, Quot.sound].
+Generated recursion helper Sine.wave._unsafe_rec
+Generated recursion helper Sine.screen._unsafe_rec
+Replaying 557 logical declarations from 49 modules, excluding 2 generated helpers.
+Kernel replay into mathlib succeeded, including Sine.exists_phase.
